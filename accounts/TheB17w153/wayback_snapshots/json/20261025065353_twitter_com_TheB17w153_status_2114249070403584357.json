@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1571848301594705927",
+    "conversation_id": "2114249070403584357",
+    "created_at": "2026-10-25T06:53:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T07:53:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114249070403584357"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2065149033379971072",
+          "start": 3,
+          "username": "Lomyral896444"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114249070403584357",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114163252242649433",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lomyral896444: 经常是亲着亲着手就不老实开始导管子，然后就顺其自然做了起来。\n两人对彼此说得最多的话就是爱与喜欢，空泛的语言难以精准地传递心中涌动着的情感，自然变得像皮肤饥渴一样时时刻刻都贴在一起。\n当胸腹部紧紧贴住对方的躯体时，满足感与幸福感胜过任何阿片…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1571848301594705927",
+        "conversation_id": "2114249070403584357",
+        "created_at": "2026-10-25T06:53:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:53:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114249070403584357"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2065149033379971072",
+              "start": 3,
+              "username": "Lomyral896444"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114249070403584357",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114163252242649433",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lomyral896444: 经常是亲着亲着手就不老实开始导管子，然后就顺其自然做了起来。\n两人对彼此说得最多的话就是爱与喜欢，空泛的语言难以精准地传递心中涌动着的情感，自然变得像皮肤饥渴一样时时刻刻都贴在一起。\n当胸腹部紧紧贴住对方的躯体时，满足感与幸福感胜过任何阿片…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065149033379971072",
+        "conversation_id": "2114163252242649433",
+        "created_at": "2026-10-25T01:12:53.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T02:12:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114163252242649433"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114163252242649433",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "经常是亲着亲着手就不老实开始导管子，然后就顺其自然做了起来。\n两人对彼此说得最多的话就是爱与喜欢，空泛的语言难以精准地传递心中涌动着的情感，自然变得像皮肤饥渴一样时时刻刻都贴在一起。\n当胸腹部紧紧贴住对方的躯体时，满足感与幸福感胜过任何阿片一戳即破的、空洞的药效。\n原来幸福是可以被听到的，是可以被触摸到的，是可以被嗅闻到的——是可以被我皮肤上的每一个细胞确确实实地感知到的。\n我们没有秘密，共享一切。躯体与命运互相缠绕，好像我们本就是一体。\n我们本该一体。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 547,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "经常是亲着亲着手就不老实开始导管子，然后就顺其自然做了起来。\n两人对彼此说得最多的话就是爱与喜欢，空泛的语言难以精准地传递心中涌动着的情感，自然变得像皮肤饥渴一样时时刻刻都贴在一起。\n当胸腹部紧紧贴住对方的躯体时，满足感与幸福感胜过任何阿片一戳即破的、空洞的药效。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2114249070403584357",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 570,
+          "following_count": 659,
+          "like_count": 2095,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 767
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T19:09:32.000Z",
+        "description": "enby，he/they(他/ta)|INTP/重抑中焦\n最爱的骚b❤️：@TheB17w153|申必内容：@Zukawbit\n碎碎念推，不吸毒|这里是四号机，互关寻回中，下面是匿名提问箱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 37,
+                "username": "TheB17w153"
+              },
+              {
+                "end": 63,
+                "start": 54,
+                "username": "Zukawbit"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "peing.net/zh-TW/lomyral",
+                "end": 23,
+                "expanded_url": "https://peing.net/zh-TW/lomyral",
+                "start": 0,
+                "url": "https://t.co/WpWmwWAsHM"
+              }
+            ]
+          }
+        },
+        "id": "2065149033379971072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114245663940817171",
+        "name": "Lomyral 4.0",
+        "pinned_tweet_id": "2070796191520952604",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065149033379971072/1781340520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065150134065954816/FdqO6LUP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 806,
+          "following_count": 499,
+          "like_count": 5846,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 1257
+        },
+        "url": "https://t.co/WpWmwWAsHM",
+        "username": "Lomyral896444",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

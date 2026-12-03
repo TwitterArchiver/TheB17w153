@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1571848301594705927",
+    "conversation_id": "2107941611468730583",
+    "created_at": "2026-10-07T21:10:18.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T22:10:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107941611468730583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1986452594206838785",
+          "start": 0,
+          "username": "Idontselldrug"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/kauazinhosw/st…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/kauazinhosw/status/2107249826270486762",
+          "start": 15,
+          "url": "https://t.co/jrV9Tmv6Oh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107941611468730583",
+    "in_reply_to_user_id": "1986452594206838785",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107249826270486762",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Idontselldrug https://t.co/jrV9Tmv6Oh"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1571848301594705927",
+        "conversation_id": "2107941611468730583",
+        "created_at": "2026-10-07T21:10:18.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T22:10:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107941611468730583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1986452594206838785",
+              "start": 0,
+              "username": "Idontselldrug"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/kauazinhosw/st…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/kauazinhosw/status/2107249826270486762",
+              "start": 15,
+              "url": "https://t.co/jrV9Tmv6Oh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107941611468730583",
+        "in_reply_to_user_id": "1986452594206838785",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107249826270486762",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Idontselldrug https://t.co/jrV9Tmv6Oh"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1586733082714988546",
+        "conversation_id": "2107249826270486762",
+        "created_at": "2026-10-05T23:21:24.000Z",
+        "display_text_range": [
+          0,
+          170
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T00:21:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107249826270486762"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107249826270486762",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 391,
+          "impression_count": 307543,
+          "like_count": 17360,
+          "quote_count": 117,
+          "reply_count": 40,
+          "retweet_count": 2089
+        },
+        "reply_settings": "everyone",
+        "text": "10 anos: nunca vou beber\n12 anos: nunca vou fumar\n14 anos: nunca vou fumar maconha \n16 anos: nunca vou baforar\n18 anos: nunca vou cheirar\n20 anos: aceito tudo menos crack"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2107941611468730583",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 557,
+          "following_count": 636,
+          "like_count": 2041,
+          "listed_count": 1,
+          "media_count": 107,
+          "tweet_count": 745
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2107925382137835749",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1638,
+          "following_count": 355,
+          "like_count": 4311,
+          "listed_count": 0,
+          "media_count": 712,
+          "tweet_count": 4595
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-30T14:53:54.000Z",
+        "description": "@palmeiras @mortalkombat @saw",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 0,
+                "username": "palmeiras"
+              },
+              {
+                "end": 24,
+                "start": 11,
+                "username": "mortalkombat"
+              },
+              {
+                "end": 29,
+                "start": 25,
+                "username": "saw"
+              }
+            ]
+          }
+        },
+        "id": "1586733082714988546",
+        "is_identity_verified": false,
+        "location": "Hotel Cortez",
+        "most_recent_tweet_id": "2107714532802232515",
+        "name": "viktorzinhoⓅ",
+        "pinned_tweet_id": "1684271220475174912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586733082714988546/1786423322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087350722052456448/B8VAGQ0V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 76,
+          "like_count": 28465,
+          "listed_count": 0,
+          "media_count": 1389,
+          "tweet_count": 18410
+        },
+        "url": "",
+        "username": "kauazinhosw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1571848301594705927",
+    "conversation_id": "2120182167397646344",
+    "created_at": "2026-11-13T15:25:53.000Z",
+    "display_text_range": [
+      39,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T16:25:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121263286855586197"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "878794367103676416",
+          "start": 0,
+          "username": "_NekoKage"
+        },
+        {
+          "end": 26,
+          "id": "2011009188055695362",
+          "start": 11,
+          "username": "BillQuagmire96"
+        },
+        {
+          "end": 38,
+          "id": "2071570470512508928",
+          "start": 27,
+          "username": "ABCDMMviha"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121263286855586197",
+    "in_reply_to_user_id": "878794367103676416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121250765092307152",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_NekoKage @BillQuagmire96 @ABCDMMviha 还有原教旨主义"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1571848301594705927",
+        "conversation_id": "2120182167397646344",
+        "created_at": "2026-11-13T15:25:53.000Z",
+        "display_text_range": [
+          39,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121263286855586197"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "878794367103676416",
+              "start": 0,
+              "username": "_NekoKage"
+            },
+            {
+              "end": 26,
+              "id": "2011009188055695362",
+              "start": 11,
+              "username": "BillQuagmire96"
+            },
+            {
+              "end": 38,
+              "id": "2071570470512508928",
+              "start": 27,
+              "username": "ABCDMMviha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121263286855586197",
+        "in_reply_to_user_id": "878794367103676416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121250765092307152",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_NekoKage @BillQuagmire96 @ABCDMMviha 还有原教旨主义"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "878794367103676416",
+        "conversation_id": "2120182167397646344",
+        "created_at": "2026-11-13T14:36:07.000Z",
+        "display_text_range": [
+          40,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:36:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121250765092307152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1571848301594705927",
+              "start": 0,
+              "username": "TheB17w153"
+            },
+            {
+              "end": 27,
+              "id": "2011009188055695362",
+              "start": 12,
+              "username": "BillQuagmire96"
+            },
+            {
+              "end": 39,
+              "id": "2071570470512508928",
+              "start": 28,
+              "username": "ABCDMMviha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121250765092307152",
+        "in_reply_to_user_id": "1571848301594705927",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120780845665636815",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TheB17w153 @BillQuagmire96 @ABCDMMviha no eq ever"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2121263286855586197",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 582,
+          "following_count": 648,
+          "like_count": 2176,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 804
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-25T01:57:59.000Z",
+        "description": "🏳️‍⚧️She/They 👩‍❤️‍👩lesbian💉HRT 21.5.1 持证💁INFP🐈猫⚡电工？💻GNU/Linux🦿biid🏥罕见病癌症病弱小女孩📷膠片攝影/相机维修🚬大烟鬼⌚️入门表匠🖥Vintage Mac⚠️裏推:@Kage_Spec😇taken",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 125,
+                "start": 115,
+                "username": "Kage_Spec"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/neko-kage",
+                "end": 23,
+                "expanded_url": "https://github.com/neko-kage",
+                "start": 0,
+                "url": "https://t.co/nHiCpm0srU"
+              }
+            ]
+          }
+        },
+        "id": "878794367103676416",
+        "is_identity_verified": false,
+        "location": "中国 河北省 邯郸市",
+        "most_recent_tweet_id": "2121252124147458202",
+        "name": "NekoKage📸影貓",
+        "pinned_tweet_id": "2032211952341303592",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/878794367103676416/1784999152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999359701197426688/XVYEHKoh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9121,
+          "following_count": 6833,
+          "like_count": 16950,
+          "listed_count": 20,
+          "media_count": 3208,
+          "tweet_count": 23583
+        },
+        "url": "https://t.co/nHiCpm0srU",
+        "username": "_NekoKage",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-13T09:36:45.000Z",
+        "description": "無し",
+        "id": "2011009188055695362",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121092895914815661",
+        "name": "Bill Quagmire",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011009188055695362/1791687546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011024190858772480/BALVK5FP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 17,
+          "like_count": 77,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 137
+        },
+        "url": "",
+        "username": "BillQuagmire96",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T12:25:17.000Z",
+        "description": "用大白话聊 AI 和科技热点｜偶尔发疯分享日常😂｜一手消息\n你关我回",
+        "id": "2071570470512508928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121262697610461436",
+        "name": "倾城一笑",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071570470512508928/1793284291",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116187110961197056/-EMyfJJQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5103,
+          "following_count": 5083,
+          "like_count": 4739,
+          "listed_count": 1,
+          "media_count": 198,
+          "tweet_count": 5162
+        },
+        "url": "",
+        "username": "ABCDMMviha",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

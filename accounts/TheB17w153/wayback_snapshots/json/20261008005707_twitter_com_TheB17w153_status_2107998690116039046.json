@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1571848301594705927",
+    "conversation_id": "2107998690116039046",
+    "created_at": "2026-10-08T00:57:07.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T01:57:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107998690116039046"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/evansrichter/s…",
+          "end": 66,
+          "expanded_url": "https://twitter.com/evansrichter/status/2107868249002217569",
+          "start": 43,
+          "url": "https://t.co/klTTXs0SJi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107998690116039046",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107868249002217569",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "浙江绍兴柯桥柯桥街道华宇天庭\n18989547320\n账号被ghostban只能转帖 https://t.co/klTTXs0SJi"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1571848301594705927",
+        "conversation_id": "2107998690116039046",
+        "created_at": "2026-10-08T00:57:07.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T01:57:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107998690116039046"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/evansrichter/s…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/evansrichter/status/2107868249002217569",
+              "start": 43,
+              "url": "https://t.co/klTTXs0SJi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107998690116039046",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107868249002217569",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "浙江绍兴柯桥柯桥街道华宇天庭\n18989547320\n账号被ghostban只能转帖 https://t.co/klTTXs0SJi"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083858416402079745",
+        "conversation_id": "2107868249002217569",
+        "created_at": "2026-10-07T16:18:47.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T17:18:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107868249002217569"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/d9nmTTT/status…",
+              "end": 77,
+              "expanded_url": "https://twitter.com/d9nmTTT/status/2107820029215703259",
+              "start": 54,
+              "url": "https://t.co/dRW6vb6PcQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107868249002217569",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1702,
+          "like_count": 37,
+          "quote_count": 5,
+          "reply_count": 1,
+          "retweet_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107820029215703259",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有谁知道東九老师现实信息的吗？干预一下拜托了。\n求扩散求转贴，看到的求转贴，转贴的挑5个给5.2，感激不尽 https://t.co/dRW6vb6PcQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2107998690116039046",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 557,
+          "following_count": 636,
+          "like_count": 2041,
+          "listed_count": 1,
+          "media_count": 107,
+          "tweet_count": 747
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男 19岁\n自由意识共产主义\n马克思主义\nLGBTQ+全友好\n🇵🇸🕊️\nENFP\n欢迎互fo，互fo欢迎扩列",
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107989172791423385",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2101715146641211874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098376155514724352/Dmxindkp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 820,
+          "like_count": 13264,
+          "listed_count": 0,
+          "media_count": 115,
+          "tweet_count": 3168
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

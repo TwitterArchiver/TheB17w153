@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112111857989500928",
+        "3_2112111858010525696",
+        "3_2112111858253787137"
+      ]
+    },
+    "author_id": "1571848301594705927",
+    "conversation_id": "2112111909113839645",
+    "created_at": "2026-10-19T09:21:34.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T10:21:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112111909113839645"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/vh9Xs8bZen",
+          "end": 79,
+          "expanded_url": "https://x.com/TheB17w153/status/2112111909113839645/video/1",
+          "media_key": "13_2112111857989500928",
+          "start": 56,
+          "url": "https://t.co/vh9Xs8bZen"
+        },
+        {
+          "display_url": "pic.x.com/vh9Xs8bZen",
+          "end": 79,
+          "expanded_url": "https://x.com/TheB17w153/status/2112111909113839645/video/1",
+          "media_key": "3_2112111858010525696",
+          "start": 56,
+          "url": "https://t.co/vh9Xs8bZen"
+        },
+        {
+          "display_url": "pic.x.com/vh9Xs8bZen",
+          "end": 79,
+          "expanded_url": "https://x.com/TheB17w153/status/2112111909113839645/video/1",
+          "media_key": "3_2112111858253787137",
+          "start": 56,
+          "url": "https://t.co/vh9Xs8bZen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112111909113839645",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2112111857989500928"
+      },
+      {
+        "media_key": "3_2112111858010525696"
+      },
+      {
+        "media_key": "3_2112111858253787137"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "The Careless Whisper AR-9 platform 9x\n19mm Modification https://t.co/vh9Xs8bZen"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19668,
+        "height": 1280,
+        "media_key": "13_2112111857989500928",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112111857989500928/img/RcRu4nkEV6QnA3N3.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112111857989500928/vid/avc1/320x568/tZVzq6f5bTzWuGK_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112111857989500928/vid/avc1/480x852/LZRlpASwrQXndakX.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112111857989500928/vid/avc1/720x1280/gt028wO91_Hflcdw.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112111857989500928/pl/EyTiBKdbJES88TXm.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112111858010525696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-6i16bkAAks4d.jpg",
+        "width": 1642
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112111858253787137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-6i20bcAEPsB4.jpg",
+        "width": 1604
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112111857989500928",
+            "3_2112111858010525696",
+            "3_2112111858253787137"
+          ]
+        },
+        "author_id": "1571848301594705927",
+        "conversation_id": "2112111909113839645",
+        "created_at": "2026-10-19T09:21:34.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:21:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112111909113839645"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vh9Xs8bZen",
+              "end": 79,
+              "expanded_url": "https://x.com/TheB17w153/status/2112111909113839645/video/1",
+              "media_key": "13_2112111857989500928",
+              "start": 56,
+              "url": "https://t.co/vh9Xs8bZen"
+            },
+            {
+              "display_url": "pic.x.com/vh9Xs8bZen",
+              "end": 79,
+              "expanded_url": "https://x.com/TheB17w153/status/2112111909113839645/video/1",
+              "media_key": "3_2112111858010525696",
+              "start": 56,
+              "url": "https://t.co/vh9Xs8bZen"
+            },
+            {
+              "display_url": "pic.x.com/vh9Xs8bZen",
+              "end": 79,
+              "expanded_url": "https://x.com/TheB17w153/status/2112111909113839645/video/1",
+              "media_key": "3_2112111858253787137",
+              "start": 56,
+              "url": "https://t.co/vh9Xs8bZen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112111909113839645",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2112111857989500928"
+          },
+          {
+            "media_key": "3_2112111858010525696"
+          },
+          {
+            "media_key": "3_2112111858253787137"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "The Careless Whisper AR-9 platform 9x\n19mm Modification https://t.co/vh9Xs8bZen"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2112111909113839645",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 658,
+          "like_count": 2085,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 764
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

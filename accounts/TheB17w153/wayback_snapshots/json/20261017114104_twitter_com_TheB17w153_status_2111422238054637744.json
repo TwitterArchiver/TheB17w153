@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111422229963853824"
+      ]
+    },
+    "author_id": "1571848301594705927",
+    "conversation_id": "2111422238054637744",
+    "created_at": "2026-10-17T11:41:04.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T12:41:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111422238054637744"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/9OFqftwBHz",
+          "end": 23,
+          "expanded_url": "https://x.com/TheB17w153/status/2111422238054637744/photo/1",
+          "media_key": "3_2111422229963853824",
+          "start": 0,
+          "url": "https://t.co/9OFqftwBHz"
+        },
+        {
+          "display_url": "x.com/wynrosei/statu…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/wynrosei/status/2111109295211466830",
+          "start": 24,
+          "url": "https://t.co/ZuDJlaZlis"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111422238054637744",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2111422229963853824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111109295211466830",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/9OFqftwBHz https://t.co/ZuDJlaZlis"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111422229963853824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1HVNPb0AAWDVq.jpg",
+        "width": 1078
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2111109288282533888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwqtmobsAAoSgh.jpg",
+        "width": 952
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111422229963853824"
+          ]
+        },
+        "author_id": "1571848301594705927",
+        "conversation_id": "2111422238054637744",
+        "created_at": "2026-10-17T11:41:04.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:41:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111422238054637744"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9OFqftwBHz",
+              "end": 23,
+              "expanded_url": "https://x.com/TheB17w153/status/2111422238054637744/photo/1",
+              "media_key": "3_2111422229963853824",
+              "start": 0,
+              "url": "https://t.co/9OFqftwBHz"
+            },
+            {
+              "display_url": "x.com/wynrosei/statu…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/wynrosei/status/2111109295211466830",
+              "start": 24,
+              "url": "https://t.co/ZuDJlaZlis"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111422238054637744",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2111422229963853824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111109295211466830",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/9OFqftwBHz https://t.co/ZuDJlaZlis"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111109288282533888"
+          ]
+        },
+        "author_id": "1835949883490283520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111109295211466830",
+        "created_at": "2026-10-16T14:57:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:57:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111109295211466830"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0bWBKx1MEe",
+              "end": 23,
+              "expanded_url": "https://x.com/wynrosei/status/2111109295211466830/photo/1",
+              "media_key": "3_2111109288282533888",
+              "start": 0,
+              "url": "https://t.co/0bWBKx1MEe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111109295211466830",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2111109288282533888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1354,
+          "impression_count": 310321,
+          "like_count": 15344,
+          "quote_count": 303,
+          "reply_count": 53,
+          "retweet_count": 1853
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/0bWBKx1MEe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2111422238054637744",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 648,
+          "like_count": 2078,
+          "listed_count": 1,
+          "media_count": 111,
+          "tweet_count": 757
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-17T07:52:23.000Z",
+        "description": "",
+        "id": "1835949883490283520",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111417743891386789",
+        "name": "໊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1835949883490283520/1790910142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105855876020285440/v1vMVtr6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29984,
+          "following_count": 47,
+          "like_count": 2801,
+          "listed_count": 109,
+          "media_count": 200,
+          "tweet_count": 1392
+        },
+        "url": "",
+        "username": "wynrosei",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1571848301594705927",
+    "conversation_id": "2121642247221547380",
+    "created_at": "2026-11-15T05:25:18.000Z",
+    "display_text_range": [
+      16,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T06:25:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121836921840402552"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2099949406057381888",
+          "start": 0,
+          "username": "endingbingkuai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121836921840402552",
+    "in_reply_to_user_id": "2099949406057381888",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121642247221547380",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@endingbingkuai at your service sir"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1571848301594705927",
+        "conversation_id": "2121642247221547380",
+        "created_at": "2026-11-15T05:25:18.000Z",
+        "display_text_range": [
+          16,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:25:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121836921840402552"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2099949406057381888",
+              "start": 0,
+              "username": "endingbingkuai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121836921840402552",
+        "in_reply_to_user_id": "2099949406057381888",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121642247221547380",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@endingbingkuai at your service sir"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099949406057381888",
+        "conversation_id": "2121642247221547380",
+        "created_at": "2026-11-14T16:31:44.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:31:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121642247221547380"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121642247221547380",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 970,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我看看我能叫来多少人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2121836921840402552",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 583,
+          "following_count": 647,
+          "like_count": 2182,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 807
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-15T19:53:28.000Z",
+        "description": "前世冰块@LLLLEnding\n一个唐比｜od｜🚪52",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 4,
+                "username": "LLLLEnding"
+              }
+            ]
+          }
+        },
+        "id": "2099949406057381888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121829659490844868",
+        "name": "冰块🧊4.0",
+        "pinned_tweet_id": "2102412834458292627",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099949406057381888/1794004689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102403335081095168/FTERfVpz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 545,
+          "following_count": 347,
+          "like_count": 2351,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 440
+        },
+        "url": "",
+        "username": "endingbingkuai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

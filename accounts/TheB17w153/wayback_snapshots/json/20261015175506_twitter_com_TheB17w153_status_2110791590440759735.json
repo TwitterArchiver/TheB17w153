@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1571848301594705927",
+    "conversation_id": "2110791590440759735",
+    "created_at": "2026-10-15T17:55:06.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T18:55:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110791590440759735"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1978226883075485696",
+          "start": 3,
+          "username": "ShiiPPlay"
+        },
+        {
+          "end": 30,
+          "id": "1879227475391307776",
+          "start": 15,
+          "username": "NingRainy77984"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110791590440759735",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109405527574827162",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ShiiPPlay: @NingRainy77984 Como vocês conseguiram vencer essa guerra? \nAqui é defendido que o traficante é uma vítima da sociedade, poi…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1571848301594705927",
+        "conversation_id": "2110791590440759735",
+        "created_at": "2026-10-15T17:55:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T18:55:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110791590440759735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1978226883075485696",
+              "start": 3,
+              "username": "ShiiPPlay"
+            },
+            {
+              "end": 30,
+              "id": "1879227475391307776",
+              "start": 15,
+              "username": "NingRainy77984"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110791590440759735",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109405527574827162",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ShiiPPlay: @NingRainy77984 Como vocês conseguiram vencer essa guerra? \nAqui é defendido que o traficante é uma vítima da sociedade, poi…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1978226883075485696",
+        "conversation_id": "2109235943924228115",
+        "created_at": "2026-10-11T22:07:23.000Z",
+        "display_text_range": [
+          16,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T23:07:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109405527574827162"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1879227475391307776",
+              "start": 0,
+              "username": "NingRainy77984"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109405527574827162",
+        "in_reply_to_user_id": "1879227475391307776",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 56,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109386433954042026",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NingRainy77984 Como vocês conseguiram vencer essa guerra? \nAqui é defendido que o traficante é uma vítima da sociedade, pois o estado não conseguiu ajudá-lo em sua trajetória e para ele só restou se aliar ao crime.\nÉ muito pregado que as pessoas roubam porque estão com fome."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2110791590440759735",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 565,
+          "following_count": 632,
+          "like_count": 2068,
+          "listed_count": 1,
+          "media_count": 110,
+          "tweet_count": 756
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-14T22:30:37.000Z",
+        "description": "Nossa vida na Terra navegando pelo universo é tão incrivelmente breve na escala do tempo, que por causa disso, somos tão insignificantes na realidade do tempo.",
+        "id": "1978226883075485696",
+        "is_identity_verified": false,
+        "location": "Terra 🌎",
+        "most_recent_tweet_id": "2110778164649542118",
+        "name": "ShipPlay",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978226883075485696/1791074636",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106545819130236928/QCqI1xfy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 408,
+          "following_count": 451,
+          "like_count": 13267,
+          "listed_count": 0,
+          "media_count": 1897,
+          "tweet_count": 9364
+        },
+        "url": "",
+        "username": "ShiiPPlay",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-14T18:02:16.000Z",
+        "description": "",
+        "id": "1879227475391307776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110775189646790888",
+        "name": "Rainy Ning",
+        "pinned_tweet_id": "1965300216657285322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1879227475391307776/1760597114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978713745783484416/SiY8OReG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 77,
+          "like_count": 1824,
+          "listed_count": 1,
+          "media_count": 7,
+          "tweet_count": 608
+        },
+        "url": "",
+        "username": "NingRainy77984",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
